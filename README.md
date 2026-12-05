@@ -5,6 +5,9 @@
 
 **Team 02:** Ao Liyuan, Wang Liyuan, Xu Xiaoyan, Huang Duanfu, Zhu Qinyi, Lu Mengjie
 
+**Team submission repository:** https://github.com/origami00025-lab/CISC7204-Class_C-Team_02-FinalProject
+(This repository is Zhu Qinyi's personal showcase copy for the individual data science portfolio.)
+
 **Research question.** Which indicators — goods trade, gaming service exports, or visitor
 arrivals — show more stable contemporaneous and lead–lag associations with residential
 property prices in Macao? Do the correlations observed in levels persist after differencing?
